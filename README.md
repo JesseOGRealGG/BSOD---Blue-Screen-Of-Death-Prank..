@@ -4,7 +4,7 @@
 <img width="2560" height="1600" alt="Screenshot 2026-06-08 172524" src="https://github.com/user-attachments/assets/be953639-5833-4ee0-aa9b-1afb89b78d5e" />
 <img width="2560" height="1600" alt="Screenshot 2026-06-08 172555" src="https://github.com/user-attachments/assets/9b0ad7d4-eb7a-453b-9820-c4457ca1847f" />
 
-This Pictures are an example.. (Disclaimer: This Contains Jump Scares with Granpas)
+These Pictures are an example.. (Disclaimer: This Contains Jump Scares with Granpas)
 
 
 A Python prank application that simulates a fake system crash using fullscreen visuals, screenshots, and horror sound effects. The program captures the user's desktop and overlays it with images to create an immersive fake crash experience.
